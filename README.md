@@ -1,6 +1,8 @@
 # csdm
 Panel Model Estimation with Cross-Sectional Dependence Use csdm With (In) R Software
 
+https://www.youtube.com/watch?v=bQi-3WJahEk
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
